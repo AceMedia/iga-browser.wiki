@@ -14,4 +14,4 @@ IGA opens its local start page with your bookmarks. Click the current tab or pre
 | Escape | Step back from the current control, page or panel |
 | Ctrl+Shift+I | Desktop DevTools |
 
-IGA keeps up to four pages open. On Windows, open tabs appear in the title bar. Use the + button to open a tab and use Ctrl+W to close the current one. Hover over a header icon to see its name. **Settings → Appearance** holds the system, dark and light themes and accent colours. On the uConsole, use the D-pad and keyboard to reach the page, the address and the Ops tab row.
+IGA keeps up to four pages open. On Windows, open tabs appear in the title bar. Use the + button to open a tab. Use its × button to close it, or press Ctrl+W to close the current tab. Hover over a header icon to see its name. **Settings → Appearance** holds the system, dark and light themes and accent colours. On the uConsole, use the D-pad and keyboard to reach the page, the address and the Ops tab row.
