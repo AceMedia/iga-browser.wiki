@@ -17,3 +17,5 @@ IGA opens its local start page with your bookmarks. Click the current tab or pre
 IGA keeps up to four pages open. On Windows, open tabs appear in the title bar. Use the + button to open a tab. Use its × button to close it, or press Ctrl+W to close the current tab. Hover over a header icon to see its name. **Settings → Appearance** holds the system, dark and light themes and accent colours. On the uConsole, use the D-pad and keyboard to reach the page, the address and the Ops tab row.
 
 Press **Ctrl+Shift+T** or choose **Reopen last page** in the browser menu to reopen the last web page you closed. IGA keeps this address in memory for the current session.
+
+Click the address or press **Ctrl+L** to edit it. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Browser graphics** for local WebGL and WebGPU checks.

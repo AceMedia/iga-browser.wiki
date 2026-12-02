@@ -8,11 +8,11 @@ Download **IGA-Setup-windows-x64.exe** and **SHA256SUMS** from the same [release
 Get-FileHash .\IGA-Setup-windows-x64.exe -Algorithm SHA256
 ```
 
-Preview 6 is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
+Preview 7 is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
 
 ![Windows Preview 4 showing the globe, tabs and tab close buttons](https://raw.githubusercontent.com/wiki/AceMedia/iga-browser/img/windows-preview-4.png)
 
-Windows 11 draws its native border and rounded corners around IGA’s custom title bar. The title bar and address bar use the same height and icon size.
+Windows 11 draws its native border and rounded corners around IGA’s custom title bar. The title bar and address bar use the same height and icon size. Drag from blank space in the title bar to move the window. Tabs and buttons keep their own click actions.
 
 ## Updates
 
