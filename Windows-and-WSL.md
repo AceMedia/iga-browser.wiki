@@ -20,6 +20,8 @@ I’ve added automatic Windows update checks at startup and every hour while IGA
 
 Accept the download and IGA checks it against the published SHA-256 digest. Choose **Help → Restart to update** to install and reopen IGA, or keep browsing and let it apply after you close the app. After a successful upgrade, IGA opens the changelog in a new tab. Use the existing installer prompt once to move from Preview 7 or earlier to Preview 8.
 
+**Help → Update log** shows the last 40 update events kept on this PC. It shows whether setup succeeded, whether IGA opened again, and whether the changelog loaded. Updates started from Preview 10 or later also identify when the updater itself relaunched IGA.
+
 ## Ubuntu on WSL 2
 
 Install [WSL with Linux GUI support](https://learn.microsoft.com/en-us/windows/wsl/tutorials/gui-apps) and start an Ubuntu WSL 2 distribution. Run the following inside Ubuntu.
