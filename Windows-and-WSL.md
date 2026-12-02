@@ -8,7 +8,7 @@ Download **IGA-Setup-windows-x64.exe** and **SHA256SUMS** from the same [release
 Get-FileHash .\IGA-Setup-windows-x64.exe -Algorithm SHA256
 ```
 
-Preview 4 is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
+Preview 5 is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
 
 ![Windows Preview 4 showing the globe, tabs and tab close buttons](https://raw.githubusercontent.com/wiki/AceMedia/iga-browser/img/windows-preview-4.png)
 
@@ -16,7 +16,7 @@ Preview 4 is unsigned. A matching checksum checks the installer against the rele
 
 I’ve added automatic Windows update checks at startup and every hour while IGA is open. You can check any time from **Help → Check for updates**, or turn the automatic check off in Help.
 
-IGA downloads the installer after you agree, verifies it against the published SHA-256 digest and asks before it opens setup and closes the browser. To get the built-in updater from Preview 3 or earlier, download and run Preview 4 setup once.
+IGA downloads the installer after you agree, verifies it against the published SHA-256 digest and asks before it opens setup and closes the browser. To get the built-in updater from Preview 3 or earlier, download and run the current setup once.
 
 ## Ubuntu on WSL 2
 
