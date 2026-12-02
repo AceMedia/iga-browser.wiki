@@ -2,10 +2,10 @@
 
 | System | Build |
 | --- | --- |
-| Windows x64 | [Preview 8 setup](https://github.com/AceMedia/iga-browser/releases/tag/v0.1.0-preview.8). A per-user `.exe` with a bundled runtime and Start menu entry. |
-| Apple Silicon macOS | [Apple Silicon ZIP](https://github.com/AceMedia/iga-browser/releases/download/v0.1.0-preview.8/IGA-macos-arm64.zip). |
-| Intel macOS | [Intel ZIP](https://github.com/AceMedia/iga-browser/releases/download/v0.1.0-preview.8/IGA-macos-x64.zip). |
-| Linux x64 | [Linux x64 archive](https://github.com/AceMedia/iga-browser/releases/download/v0.1.0-preview.8/IGA-linux-x64.tar.gz). Extract it and run `IGA/IGA`. |
+| Windows x64 | [Preview 9 setup](https://github.com/AceMedia/iga-browser/releases/tag/v0.1.0-preview.9). A per-user `.exe` with a bundled runtime and Start menu entry. |
+| Apple Silicon macOS | [Apple Silicon ZIP](https://github.com/AceMedia/iga-browser/releases/download/v0.1.0-preview.9/IGA-macos-arm64.zip). |
+| Intel macOS | [Intel ZIP](https://github.com/AceMedia/iga-browser/releases/download/v0.1.0-preview.9/IGA-macos-x64.zip). |
+| Linux x64 | [Linux x64 archive](https://github.com/AceMedia/iga-browser/releases/download/v0.1.0-preview.9/IGA-linux-x64.tar.gz). Extract it and run `IGA/IGA`. |
 | Ubuntu on WSL 2 | Follow [Windows and WSL](https://github.com/AceMedia/iga-browser/wiki/Windows-and-WSL). |
 | uConsole or Ace OS | Follow [AIO and Ace OS](https://github.com/AceMedia/iga-browser/wiki/AIO-and-Ace-OS). |
 
