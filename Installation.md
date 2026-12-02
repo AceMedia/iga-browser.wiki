@@ -2,7 +2,7 @@
 
 | System | Build |
 | --- | --- |
-| Windows x64 | [Preview 2 setup](https://github.com/AceMedia/iga-browser/releases/tag/v0.1.0-preview.2). A per-user `.exe` with a bundled runtime and Start menu entry. |
+| Windows x64 | [Preview 3 setup](https://github.com/AceMedia/iga-browser/releases/tag/v0.1.0-preview.3). A per-user `.exe` with a bundled runtime and Start menu entry. |
 | Apple Silicon macOS | The ARM64 ZIP from a successful [Desktop builds](https://github.com/AceMedia/iga-browser/actions/workflows/build.yml) run. |
 | Intel macOS | The x64 ZIP from the same workflow. |
 | Linux x64 | The Linux `.tar.gz` in the Linux x64 CI artifact. Extract it and run `IGA/IGA`. |

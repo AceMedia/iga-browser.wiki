@@ -8,9 +8,9 @@ Download **IGA-Setup-windows-x64.exe** and **SHA256SUMS** from the same [release
 Get-FileHash .\IGA-Setup-windows-x64.exe -Algorithm SHA256
 ```
 
-Preview 2 is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
+Preview 3 is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
 
-![Windows Preview 2 showing the icon-only header and start page](https://raw.githubusercontent.com/wiki/AceMedia/iga-browser/img/windows-preview-2.png)
+![Windows Preview 3 showing the globe, tabs and start page](https://raw.githubusercontent.com/wiki/AceMedia/iga-browser/img/windows-preview-3.png)
 
 ## Ubuntu on WSL 2
 
