@@ -8,7 +8,7 @@ Download **IGA-Setup-windows-x64.exe** and **SHA256SUMS** from the same [release
 Get-FileHash .\IGA-Setup-windows-x64.exe -Algorithm SHA256
 ```
 
-Preview 8 is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
+The preview installer is unsigned. A matching checksum checks the installer against the release file. Windows can still show an unknown publisher or SmartScreen warning. Setup installs for the current user. After installation, open **IGA Browser** from Start. To remove it, use **Settings → Apps → Installed apps**.
 
 ![Windows Preview 4 showing the globe, tabs and tab close buttons](https://raw.githubusercontent.com/wiki/AceMedia/iga-browser/img/windows-preview-4.png)
 
@@ -18,7 +18,7 @@ Windows 11 draws its native border and rounded corners around IGA’s custom tit
 
 I’ve added automatic Windows update checks at startup and every hour while IGA is open. You can check any time from **Help → Check for updates**, or turn the automatic check off in Help.
 
-Accept the download and IGA checks it against the published SHA-256 digest. Choose **Help → Restart to update** to install and reopen IGA, or keep browsing and let it apply after you close the app. After a successful upgrade, IGA opens the changelog in a new tab. Use the existing installer prompt once to move from Preview 7 or earlier to Preview 8.
+Accept the download and IGA checks it against the published SHA-256 digest. Choose **Help → Restart to update** to install and reopen IGA, or keep browsing and let it apply after you close the app. After a successful upgrade, IGA opens the changelog in a new tab.
 
 **Help → Update log** shows the last 40 update events kept on this PC. It shows whether setup succeeded, whether IGA opened again, and whether the changelog loaded. Updates started from Preview 10 or later also identify when the updater itself relaunched IGA.
 

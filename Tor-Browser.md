@@ -1,9 +1,7 @@
-# Open an address in Tor Browser
+# Tor browsing
 
-In Preview 3, open **Privacy → Open an address in Tor Browser**, paste the address and confirm. IGA starts a separately installed Tor Browser with that address. **Open Tor Browser** starts it without sending an address.
+In the current desktop release, install the Tor daemon and make it available on your PATH. Choose **Privacy → Enable Tor windows**, then **Open Tor window**. IGA waits for the daemon to connect and opens a separate window with temporary site data. If the daemon exits, IGA closes that window. The normal browser, terminal tabs and updater remain separate.
 
-IGA accepts HTTP and HTTPS addresses, including onion services. If it cannot find Tor Browser, it offers to take you to the official download page and leaves the address alone. The page opens in Tor Browser after that browser connects to Tor. IGA's own tabs use their normal connection and profile.
+IGA routes that window through Tor, but it does not provide Tor Browser's anti-fingerprinting protections. Use Tor Browser when those protections are important. See [Tor Project guidance](https://support.torproject.org/tor-browser/security/using-tor-with-other-browsers/).
 
-Fork beta of AIO Ops exposes the same handoff under **Settings → IGA**. Check your installed version before looking for the action.
-
-[Get Tor Browser](https://www.torproject.org/download/) · [Tor Project guidance on other browsers](https://support.torproject.org/tor-browser/security/using-tor-with-other-browsers/)
+The optional AIO browser can have different Tor integration. Check the documentation for the installed version.

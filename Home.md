@@ -13,7 +13,9 @@ IGA is a compact Chromium browser for the desktop and the optional browser insid
 | Using the Windows app or running Linux IGA through WSLg | [Windows and WSL](https://github.com/AceMedia/iga-browser/wiki/Windows-and-WSL) |
 | Finding controls and keyboard shortcuts | [Browsing and shortcuts](https://github.com/AceMedia/iga-browser/wiki/Browsing-and-shortcuts) |
 | Choosing what IGA keeps between sessions | [Privacy and profiles](https://github.com/AceMedia/iga-browser/wiki/Privacy-and-profiles) |
+| Using local and SSH terminal tabs | [Terminal tabs](https://github.com/AceMedia/iga-browser/wiki/Terminal-tabs) |
+| Opening an isolated Tor window | [Tor browsing](https://github.com/AceMedia/iga-browser/wiki/Tor-Browser) |
 | Using IGA inside Ops or Ace OS | [AIO and Ace OS](https://github.com/AceMedia/iga-browser/wiki/AIO-and-Ace-OS) |
 | Building, troubleshooting or reporting an issue | [Development](https://github.com/AceMedia/iga-browser/wiki/Development) · [Troubleshooting](https://github.com/AceMedia/iga-browser/wiki/Troubleshooting) |
 
-Start with the [Windows Preview 2 release](https://github.com/AceMedia/iga-browser/releases/tag/v0.1.0-preview.2) or see other platforms on the [IGA site](https://iga.acemedia.ninja/#builds).
+Choose a current desktop build on the [IGA site](https://iga.acemedia.ninja/#builds), or see the [releases](https://github.com/AceMedia/iga-browser/releases).
