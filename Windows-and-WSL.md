@@ -22,6 +22,8 @@ Accept the download and IGA checks it against the published SHA-256 digest. A do
 
 Windows updates download the full installer and apply it over the existing installation; browser profile data is stored separately. From Preview 19, setup runs more quietly. If another IGA session is still running, close it and retry; the verified download is kept for another attempt. The improved diagnostics and cleanup apply after Preview 19 has been installed.
 
+From Preview 20, launching IGA again asks an existing window or update warning to come forward. If the existing process cannot be contacted, IGA explains that the profile is already in use. The update log can also identify when IGA did not close in time for setup.
+
 **Help → Update log** shows the last 40 update events kept on this PC. It shows whether setup succeeded, whether IGA opened again, and whether the changelog loaded. Updates started from Preview 10 or later also identify when the updater itself relaunched IGA.
 
 ## Ubuntu on WSL 2
