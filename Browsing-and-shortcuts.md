@@ -21,9 +21,11 @@ From Preview 22, right-click a web tab and choose **Tab group** to create a name
 
 From Preview 23, compatible media tabs can show track details, artwork and a play/pause control. An audio visualiser appears along the tab edge when an accessible signal is available. Site, format, protected-content and artwork restrictions can limit these features; private tabs use their temporary profile.
 
+From Preview 24, the running IGA window icon follows the selected accent in **Settings → Appearance**. Pinned shortcuts and dock icons can remain cached by the operating system. Tab close controls use faint rounded rectangles with even spacing.
+
 Enable **Settings → Reopen tabs on startup** to save regular tab addresses locally. On an ordinary launch, IGA asks how many saved tabs to reopen. An updater restart resumes the opted-in session automatically. Turning the setting off deletes the saved list. This is separate from reopening a closed tab in the current session.
 
-Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. Choose **Privacy → Open private window** for a separate window. Private tabs and SSH sessions stay out of session restoration and browser agent access.
+Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. Right-click the shield, or choose **Settings → Privacy**, for a separate private window and Tor options. Private tabs and SSH sessions stay out of session restoration and browser agent access.
 
 Click the address or press **Ctrl+L** to edit it. Secure addresses show a muted `https://` prefix. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Developer Tools** to inspect the current tab. **Developer → Developer Tools placement** docks the tools left, right or bottom, or opens them in a separate window. The tools follow the browser theme and use the inspected tab's profile, including its temporary private profile.
 
