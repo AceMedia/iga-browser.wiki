@@ -1,9 +1,15 @@
 # Tor browsing
 
-From Preview 29, open **Settings → Tor**, enable Tor browsing and use **Install or update Tor** to download the verified Tor Project bundle. The panel shows installation and connection status. IGA can also use an existing Tor daemon on PATH. Choose **Settings → Privacy → Open Tor window**. IGA waits for the daemon to connect and opens a separate window with temporary site data. If the daemon exits, IGA closes that window. The normal browser, terminal tabs and updater remain separate.
+In Preview 31, click the globe at the top left of IGA to open **Settings**, then choose **Tor**.
 
-From Preview 27, ordinary profiles block onion requests. When Tor is enabled, entering or following an onion address opens it in an isolated Tor window. When it is disabled, IGA explains how to enable Tor and install the daemon. Multiple private or Tor windows can coexist; IGA checks for active windows before updating. From Preview 30, onion addresses open in an isolated Tor tab in the main IGA window. You can also choose **Privacy → New Tor tab**, or open a separate Tor window. Tor tabs show connection status, use temporary site data, and cannot fall back to a direct connection. The Tor tab exposes its browser controls to assistive technology. Its rendered page does not expose the webpage accessibility tree. The separate Tor window uses the native web view.
+1. Turn on **Enable Tor browsing**.
+2. Choose **Install or update Tor** if IGA needs a daemon. IGA verifies the official Tor Project bundle before installing it. An existing Tor daemon on PATH also works.
+3. Choose **Open Tor tab**. The tab shows connection progress and opens in the current window. Choose **Open Tor window** for a separate window.
 
-IGA routes that window through Tor, but it does not provide Tor Browser's anti-fingerprinting protections. Use Tor Browser when those protections are important. See [Tor Project guidance](https://support.torproject.org/tor-browser/security/using-tor-with-other-browsers/).
+You can also choose **Privacy → New Tor tab** or enter an onion address. If the address opens Tor settings, IGA keeps it for the tab or window you launch. Ordinary tabs block onion requests. Tor uses temporary site data and has no direct fallback when the daemon disconnects. Regular web tabs, terminal tabs and the updater run separately.
+
+Tor tab controls are accessible to assistive technology. For the webpage accessibility tree, use a separate Tor window, which has the native web view.
+
+IGA routes both Tor tabs and Tor windows through Tor. Tor Browser also includes its own anti-fingerprinting protections. Use Tor Browser when those protections are important. See [Tor Project guidance](https://support.torproject.org/tor-browser/security/using-tor-with-other-browsers/).
 
 The optional AIO browser can have different Tor integration. Check the documentation for the installed version.
