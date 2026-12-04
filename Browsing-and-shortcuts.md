@@ -15,10 +15,10 @@ IGA opens its local start page with your bookmarks. Click the current tab or pre
 | Escape | Step back from the current control, page or panel |
 | Ctrl+Shift+I | Desktop DevTools |
 
-Desktop IGA supports up to 12 web tabs. Use the + button to open a tab, its × button to close it, or Ctrl+W to close the current tab. Right-click the tab strip or use **Settings → Tabs and menus** to move the tab list to either side, show the bookmarks bar, or enable idle-tab pausing. The embedded uConsole browser has its own page limit and controls. **Settings → Appearance** holds system, dark and light themes and accent colours.
+Desktop IGA supports up to 12 web tabs. Use the + button to open a tab, its × button to close it, or Ctrl+W to close the current tab. Drag web tabs to reorder them in the top strip or sidebar. Right-click the tab strip or use **Settings → Tabs and menus** to move the tab list to either side, show the bookmarks bar, or enable idle-tab pausing. The embedded uConsole browser has its own page limit and controls. **Settings → Appearance** holds system, dark and light themes and accent colours.
 
 Enable **Settings → Reopen tabs on startup** to save regular tab addresses locally. On an ordinary launch, IGA asks how many saved tabs to reopen. An updater restart resumes the opted-in session automatically. Turning the setting off deletes the saved list. This is separate from reopening a closed tab in the current session.
 
-Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. A separate private window is also available from the title-bar control. Private tabs and SSH sessions stay out of session restoration and browser agent access.
+Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. Choose **Privacy → Open private window** for a separate window. Private tabs and SSH sessions stay out of session restoration and browser agent access.
 
-Click the address or press **Ctrl+L** to edit it. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Browser graphics** for local WebGL and WebGPU checks.
+Click the address or press **Ctrl+L** to edit it. Secure addresses show a muted `https://` prefix. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Browser graphics** for local WebGL and WebGPU checks.
