@@ -21,4 +21,6 @@ Enable **Settings → Reopen tabs on startup** to save regular tab addresses loc
 
 Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. Choose **Privacy → Open private window** for a separate window. Private tabs and SSH sessions stay out of session restoration and browser agent access.
 
-Click the address or press **Ctrl+L** to edit it. Secure addresses show a muted `https://` prefix. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Browser graphics** for local WebGL and WebGPU checks.
+Click the address or press **Ctrl+L** to edit it. Secure addresses show a muted `https://` prefix. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Developer Tools** to inspect the current tab. **Developer → Developer Tools placement** docks the tools left, right or bottom, or opens them in a separate window. The tools follow the browser theme and use the inspected tab's profile, including its temporary private profile.
+
+Choose **Developer → Browser graphics** for local WebGL and WebGPU checks.

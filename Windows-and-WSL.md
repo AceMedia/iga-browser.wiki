@@ -24,6 +24,8 @@ Windows updates download the full installer and apply it over the existing insta
 
 From Preview 20, launching IGA again asks an existing window or update warning to come forward. If the existing process cannot be contacted, IGA explains that the profile is already in use. The update log can also identify when IGA did not close in time for setup.
 
+From Preview 21, the updater also checks IGA's own packaged Qt helper processes before starting setup. If a session is still active, close it and retry. A stale orphan is handled only after additional ownership and age checks.
+
 **Help → Update log** shows the last 40 update events kept on this PC. It shows whether setup succeeded, whether IGA opened again, and whether the changelog loaded. Updates started from Preview 10 or later also identify when the updater itself relaunched IGA.
 
 ## Ubuntu on WSL 2
