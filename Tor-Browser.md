@@ -10,6 +10,8 @@ You can also choose **Privacy → New Tor tab** or enter an onion address. If th
 
 From Preview 32, the Tor address area has a subtle tint and the connection status sits alongside the address. The navigation buttons use the same pixel icons as regular tabs.
 
+From Preview 33, restarting IGA to apply a Windows update closes the Tor tabs in the current window. Close any separate Tor or private windows before restarting.
+
 Tor tab controls are accessible to assistive technology. For the webpage accessibility tree, use a separate Tor window, which has the native web view.
 
 IGA routes both Tor tabs and Tor windows through Tor. Tor Browser also includes its own anti-fingerprinting protections. Use Tor Browser when those protections are important. See [Tor Project guidance](https://support.torproject.org/tor-browser/security/using-tor-with-other-browsers/).
