@@ -17,6 +17,8 @@ IGA opens its local start page with your bookmarks. Click the current tab or pre
 
 Desktop IGA supports up to 12 web tabs. Use the + button to open a tab, its × button to close it, or Ctrl+W to close the current tab. Drag web tabs to reorder them in the top strip or sidebar. Right-click the tab strip or use **Settings → Tabs and menus** to move the tab list to either side, show the bookmarks bar, or enable idle-tab pausing. The embedded uConsole browser has its own page limit and controls. **Settings → Appearance** holds system, dark and light themes and accent colours.
 
+From Preview 22, right-click a web tab and choose **Tab group** to create a named group, assign a tab, rename or ungroup it. Drag a group by its name within the top strip or sidebar. Groups last for the current session; moving live tabs or groups between windows is still in development.
+
 Enable **Settings → Reopen tabs on startup** to save regular tab addresses locally. On an ordinary launch, IGA asks how many saved tabs to reopen. An updater restart resumes the opted-in session automatically. Turning the setting off deletes the saved list. This is separate from reopening a closed tab in the current session.
 
 Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. Choose **Privacy → Open private window** for a separate window. Private tabs and SSH sessions stay out of session restoration and browser agent access.
