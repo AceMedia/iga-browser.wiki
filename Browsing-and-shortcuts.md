@@ -21,6 +21,12 @@ From Preview 22, right-click a web tab and choose **Tab group** to create a name
 
 From Preview 23, compatible media tabs can show track details, artwork and a play/pause control. An audio visualiser appears along the tab edge when an accessible signal is available. Site, format, protected-content and artwork restrictions can limit these features; private tabs use their temporary profile.
 
+From Preview 25, choose **Help → Browser tour** for an on-screen guide that highlights browser controls. Use Back and Next to move through it, Skip or Escape to close it, and replay it from Help. The guide adapts to the available window space, including full screen.
+
+**Settings → Accessibility** offers a high-contrast browser interface and reduced motion. With reduced motion enabled, the media visualiser stops and indeterminate transfer progress remains still. Active private tabs show an accent-coloured window border.
+
+Local agent access stays enabled until you stop it or close IGA. The agent logo and rainbow border appear during authorised activity; the regular logo returns while access is idle. Only share the temporary token with a trusted client.
+
 From Preview 24, the running IGA window icon follows the selected accent in **Settings → Appearance**. Pinned shortcuts and dock icons can remain cached by the operating system. Tab close controls use faint rounded rectangles with even spacing.
 
 Enable **Settings → Reopen tabs on startup** to save regular tab addresses locally. On an ordinary launch, IGA asks how many saved tabs to reopen. An updater restart resumes the opted-in session automatically. Turning the setting off deletes the saved list. This is separate from reopening a closed tab in the current session.
