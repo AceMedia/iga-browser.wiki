@@ -7,7 +7,7 @@ on the first launch and after upgrading an existing profile that has yet to run 
 Regular browsing keeps site logins and enables local history suggestions.
 Private-focused browsing uses temporary site data and turns off history and tab
 restoration. Custom setup lets you choose storage, tracking, history and search.
-Open **Settings → Browser setup** to revisit these choices. [Preview 35 walkthrough](https://iga.acemedia.ninja/blog/safer-updates-and-browser-setup/)
+Open **Settings → Browser setup** to revisit these choices. The panel uses the active IGA theme at first launch and from Settings. [Setup walkthrough (GIF)](https://iga.acemedia.ninja/assets/preview36/setup.gif)
 
 | System | Build |
 | --- | --- |

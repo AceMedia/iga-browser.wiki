@@ -12,6 +12,13 @@
 
 Include the operating system, architecture, release tag or commit, installation path and reproduction steps when [reporting an issue](https://github.com/AceMedia/iga-browser/issues). Remove private addresses, cookies and credentials from anything you attach.
 
+## A 3D site stalls during shader warm-up
+
+On Windows, turn on **Settings → Graphics → Use Vulkan for WebGL** and restart IGA.
+Preview 36 passed the live Fuse Quest shader warm-up on a Radeon RX 7800 XT with this
+setting. Use **Browser graphics** in the Graphics or Developer menu to check which
+renderer is active and whether it can draw a test shader. [Preview 36 graphics guide](https://iga.acemedia.ninja/blog/themed-setup-and-vulkan/)
+
 ## Windows update and Google verification
 
 If an update fails, use **Help → Update log** for the recorded setup,

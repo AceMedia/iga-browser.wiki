@@ -40,4 +40,4 @@ Private tabs use temporary site data and have a purple marker. Closing the last 
 
 Click the address or press **Ctrl+L** to edit it. Secure addresses show a muted `https://` prefix. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Developer Tools** to inspect the current tab. **Developer → Developer Tools placement** docks the tools left, right or bottom, or opens them in a separate window. The tools follow the browser theme and use the inspected tab's profile, including its temporary private profile.
 
-Choose **Developer → Browser graphics** for local WebGL and WebGPU checks.
+Choose **Developer → Browser graphics** for local WebGL and WebGPU checks. The WebGL tests report shader draw results, timing and the active renderer. On Windows, try **Settings → Graphics → Use Vulkan for WebGL** if a 3D site stalls. Restart after changing it.
