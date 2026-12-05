@@ -41,3 +41,18 @@ Private tabs use temporary site data and have a purple marker. Closing the last 
 Click the address or press **Ctrl+L** to edit it. Secure addresses show a muted `https://` prefix. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Developer Tools** to inspect the current tab. **Developer → Developer Tools placement** docks the tools left, right or bottom, or opens them in a separate window. The tools follow the browser theme and use the inspected tab's profile, including its temporary private profile.
 
 Choose **Developer → Browser graphics** for local WebGL and WebGPU checks. The WebGL tests report shader draw results, timing and the active renderer. On Windows, try **Settings → Graphics → Use Vulkan for WebGL** if a 3D site stalls. Restart after changing it.
+
+## Browser pages and split tabs
+
+Type `iga:about` to see the installed browser and engine versions, check for
+updates, or open Browser graphics. Type `iga:settings` to search browser
+settings. Both pages are also available from the browser menus.
+
+Right-click a second browser tab and choose **Split to the right of the active
+tab**. Drag the divider to resize the panes, click a pane to use its address bar,
+or swap the panes from their tab menu. Hover over a browser tab to see its host,
+page status and renderer process ID when available.
+
+On Windows, open **Settings → New add-on tab** to install compatible unpacked
+Chromium extensions. The add-on tab uses a separate WebView2 profile. Full
+uBlock Origin passed the local blocking test. [Preview 37 walkthrough](https://iga.acemedia.ninja/blog/about-settings-and-split-tabs/)
