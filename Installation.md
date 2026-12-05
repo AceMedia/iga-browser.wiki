@@ -1,5 +1,14 @@
 # Installation
 
+## Choose a browsing setup
+
+IGA offers **Regular browsing**, **Private-focused browsing** and **Custom setup**
+on the first launch and after upgrading an existing profile that has yet to run setup.
+Regular browsing keeps site logins and enables local history suggestions.
+Private-focused browsing uses temporary site data and turns off history and tab
+restoration. Custom setup lets you choose storage, tracking, history and search.
+Open **Settings → Browser setup** to revisit these choices. [Preview 35 walkthrough](https://iga.acemedia.ninja/blog/safer-updates-and-browser-setup/)
+
 | System | Build |
 | --- | --- |
 | Windows x64 | [Preview 17 setup](https://github.com/AceMedia/iga-browser/releases/tag/v0.1.0-preview.17). A per-user `.exe` with a bundled runtime and Start menu entry. |

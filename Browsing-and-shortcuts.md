@@ -6,6 +6,7 @@ IGA opens its local start page with your bookmarks. Click the current tab or pre
 | --- | --- |
 | Ctrl+L | Edit the current address |
 | Ctrl+T / Ctrl+W | Open or close a page |
+| Ctrl+Alt+T on Windows / Option+Command+T on Mac / Ctrl+Shift+P on Linux | Open a private tab |
 | Ctrl+Shift+T / Cmd+Shift+T on Mac | Reopen a recently closed tab in this session |
 | Ctrl+Tab / Ctrl+Shift+Tab | Cycle pages |
 | Alt+Left / Alt+Right | Go back or forward |
@@ -21,7 +22,7 @@ From Preview 22, right-click a web tab and choose **Tab group** to create a name
 
 From Preview 23, compatible media tabs can show track details, artwork and a play/pause control. An audio visualiser appears along the tab edge when an accessible signal is available. Site, format, protected-content and artwork restrictions can limit these features; private tabs use their temporary profile.
 
-From Preview 26, enter words in the address bar to search Google by default. Choose Google, DuckDuckGo or addresses only in **Settings → Address bar search**. Suggestions come from the current regular session and from saved history when **Remember visited pages** is enabled. Private tabs do not show regular-history suggestions; clearing history removes current-session suggestions too.
+From Preview 26, enter words in the address bar to search Google by default. Choose Google, DuckDuckGo or addresses only in **Settings → Address bar search**. Suggestions come from the current regular session and from saved history when **Remember visited pages** is enabled. Private tabs use their own temporary data, and clearing history removes current-session suggestions too. Preview 35 can complete `youtube.com` when you type `youtube`. If Google’s verification page cannot display, IGA explains the response and offers an optional DuckDuckGo search.
 
 Hover over the IGA globe for the Settings cog and click it to open Settings. Compatible media tabs put artwork on the leading edge with a play/pause control on top. If no artwork is available, supported videos may provide a tiny live preview; protected and cross-origin video can prevent this.
 
@@ -35,7 +36,7 @@ From Preview 24, the running IGA window icon follows the selected accent in **Se
 
 Enable **Settings → Reopen tabs on startup** to save regular tab addresses locally. On an ordinary launch, IGA asks how many saved tabs to reopen. An updater restart resumes the opted-in session automatically. Turning the setting off deletes the saved list. This is separate from reopening a closed tab in the current session.
 
-Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. Right-click the shield, or choose **Settings → Privacy**, for a separate private window and Tor options. Private tabs and SSH sessions stay out of session restoration and browser agent access.
+Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. [Private-tab walkthrough (GIF)](https://iga.acemedia.ninja/assets/preview35/preview35-private-tab.gif) Right-click the shield, or choose **Settings → Privacy**, for a separate private window and Tor options. Private tabs and SSH sessions stay out of session restoration and browser agent access.
 
 Click the address or press **Ctrl+L** to edit it. Secure addresses show a muted `https://` prefix. The address keeps its width and the surrounding controls stay in place. Choose **Developer → Developer Tools** to inspect the current tab. **Developer → Developer Tools placement** docks the tools left, right or bottom, or opens them in a separate window. The tools follow the browser theme and use the inspected tab's profile, including its temporary private profile.
 

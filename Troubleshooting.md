@@ -12,6 +12,17 @@
 
 Include the operating system, architecture, release tag or commit, installation path and reproduction steps when [reporting an issue](https://github.com/AceMedia/iga-browser/issues). Remove private addresses, cookies and credentials from anything you attach.
 
+## Windows update and Google verification
+
+If an update fails, use **Help → Update log** for the recorded setup,
+activation and restart results. Preview 35 stages and tests the new runtime
+before switching the active Windows installation. The verified update remains
+available for a retry if setup fails.
+
+Google can ask you to verify traffic. When the verification page fails to
+display, IGA explains the response and offers an alternative search. Choose
+the DuckDuckGo link to send the same query there.
+
 ## Browser diagnostics
 
 In Preview 34, open **Settings → Diagnostics** and select **Record local diagnostics**. Reproduce the problem in a regular tab. Return to the panel and choose **Refresh log** or **Save log**. The most recent 250 entries stay on this device until they age out of the log or you choose **Clear log**.
