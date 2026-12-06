@@ -35,3 +35,7 @@ the DuckDuckGo link to send the same query there.
 In Preview 34, open **Settings → Diagnostics** and select **Record local diagnostics**. Reproduce the problem in a regular tab. Return to the panel and choose **Refresh log** or **Save log**. The most recent 250 entries stay on this device until they age out of the log or you choose **Clear log**.
 
 The log includes platform and renderer versions, page load outcomes, playback state and errors, update stages, and Tor connection status. It excludes page addresses, titles, cookies, and activity inside private and Tor pages. Playbacks on known media services are identified by service name. Saving the log creates a JSON file for you to review before you share it.
+
+## Page stopped
+
+If a renderer stops in Preview 49, choose **Reload page** in the affected tab. IGA keeps the current address so you can retry the same page. [Downloads and renderer recovery guide](https://iga.acemedia.ninja/blog/downloads-and-renderer-recovery/)

@@ -64,3 +64,7 @@ requesting origin. [Preview 40 guide](https://iga.acemedia.ninja/blog/tor-setup-
 ## Chrome extensions on Windows
 
 [Set up the optional regular-tab extension profile](https://github.com/AceMedia/iga-browser/wiki/Chrome-extensions).
+
+## Downloads with matching names
+
+Starting with Preview 49, matching filenames are saved separately with numbered suffixes. If the chosen folder is unavailable, open **Downloads** and use **Save to folder…** to save the completed file somewhere else. [Downloads and renderer recovery guide](https://iga.acemedia.ninja/blog/downloads-and-renderer-recovery/)
