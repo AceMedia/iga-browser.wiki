@@ -1,6 +1,8 @@
 **IGA Browser**
 
 - [Home](https://github.com/AceMedia/iga-browser/wiki/Home)
+- [Features](https://iga.acemedia.ninja/features/)
+- [Guides and blog](https://iga.acemedia.ninja/blog/)
 - [Installation](https://github.com/AceMedia/iga-browser/wiki/Installation)
 - [Windows and WSL](https://github.com/AceMedia/iga-browser/wiki/Windows-and-WSL)
 - [Browsing and shortcuts](https://github.com/AceMedia/iga-browser/wiki/Browsing-and-shortcuts)

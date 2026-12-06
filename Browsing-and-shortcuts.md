@@ -1,5 +1,7 @@
 # Browsing and shortcuts
 
+See the illustrated guide to [Everyday browsing](https://iga.acemedia.ninja/blog/everyday-browsing-in-iga/).
+
 IGA opens its local start page with your bookmarks. Click the current tab or press **Ctrl+L** to type an address. Use the star to bookmark the current page. When downloading, choose a destination before IGA moves the file there.
 
 | Key | Action |

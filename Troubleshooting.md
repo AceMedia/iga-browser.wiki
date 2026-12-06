@@ -1,5 +1,7 @@
 # Troubleshooting
 
+See the illustrated guide to [Developer tools and diagnostics](https://iga.acemedia.ninja/blog/develop-and-diagnose-in-iga/).
+
 | Symptom | What to check |
 | --- | --- |
 | Windows shows Unknown publisher | Preview 2 is unsigned. Verify the exact release and checksum before choosing whether to run it. |

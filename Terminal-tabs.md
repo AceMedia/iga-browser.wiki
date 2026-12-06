@@ -1,5 +1,7 @@
 # Terminal tabs
 
+See the illustrated guide to [Python and terminal workspaces](https://iga.acemedia.ninja/blog/python-and-terminal-workspaces/).
+
 Choose **Developer → New terminal tab** to open a local shell on Linux or macOS, or the default installed WSL distribution on Windows. On Windows without a configured WSL distribution, this opens the SSH connection form. Choose **New SSH tab** for a remote connection.
 
 IGA uses the operating system's OpenSSH client for host-key verification and authentication. Closing a terminal ends its session. From Preview 21, IGA also waits briefly for its own terminal cleanup when closing the browser. Terminal tabs are excluded from browser history, regular session restoration and browser agent access.
