@@ -34,7 +34,7 @@ Local agent access stays enabled until you stop it or close IGA. The agent logo 
 
 From Preview 24, the running IGA window icon follows the selected accent in **Settings → Appearance**. Pinned shortcuts and dock icons can remain cached by the operating system. Tab close controls use faint rounded rectangles with even spacing.
 
-Enable **Settings → Reopen tabs on startup** to save regular tab addresses locally. On an ordinary launch, IGA asks how many saved tabs to reopen. An updater restart resumes the opted-in session automatically. Turning the setting off deletes the saved list. This is separate from reopening a closed tab in the current session.
+Enable **Settings → Reopen tabs on startup** to save regular tab addresses locally. After an update or restart, IGA asks whether to reopen saved regular tabs. Background tabs load when selected. Turning the setting off deletes the saved list. This is separate from reopening a closed tab in the current session.
 
 Private tabs use temporary site data and have a purple marker. Closing the last private tab ends its temporary session. The shield beside + opens a private tab in the same window. [Private-tab walkthrough (GIF)](https://iga.acemedia.ninja/assets/preview35/preview35-private-tab.gif) Right-click the shield, or choose **Settings → Privacy**, for a separate private window and Tor options. Private tabs and SSH sessions stay out of session restoration and browser agent access.
 

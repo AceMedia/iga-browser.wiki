@@ -34,3 +34,5 @@ For NordVPN, sign in and connect from **Open controls**, then choose **Check aga
 In Windows Preview 46, the check reads proxy control from the NordVPN popup. Choose **Copy routing details** to share the IGA version, proxy-control status, whether each request completed and whether their addresses matched. The report excludes IP addresses. If **Settings → Diagnostics → Record local diagnostics** is enabled, the local diagnostics log also records the outcome.
 
 [Preview 46 routing guide and GIF](https://iga.acemedia.ninja/blog/copy-routing-details/)
+
+In Preview 48, click the uBlock Origin Lite button on a regular web page to see the site and its filtering controls. IGA uses the extension’s granted site permissions and its own translations. [Toolbar and tab recovery guide](https://iga.acemedia.ninja/blog/ublock-controls-and-tab-recovery/)
