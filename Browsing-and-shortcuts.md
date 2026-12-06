@@ -59,5 +59,8 @@ choose **Install Tor and open tab**. IGA verifies the download and opens the
 address in an isolated IGA tab.
 
 Update and website dialogs follow the IGA theme. Website prompts show the
-requesting origin. Preview 40 retires the separate browser hosts for add-ons.
-Native Chrome extension support is in development. [Preview 40 guide](https://iga.acemedia.ninja/blog/tor-setup-and-browser-dialogs/)
+requesting origin. [Preview 40 guide](https://iga.acemedia.ninja/blog/tor-setup-and-browser-dialogs/)
+
+## Chrome extensions on Windows
+
+[Set up the optional regular-tab extension profile](https://github.com/AceMedia/iga-browser/wiki/Chrome-extensions).
